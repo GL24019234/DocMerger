@@ -1,0 +1,6 @@
+gmail_git_ingest/
+├── ingest.py
+├── credentials.json
+├── token.json
+└── repo/
+    └── .git/
